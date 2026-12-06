@@ -24,7 +24,7 @@
 <table>
 <tr>
 <td width="50%" valign="top">
-<a href="https://www.youtube.com/watch?v=pR-3KYYovHM"><img src="https://i.ytimg.com/vi/pR-3KYYovHM/maxresdefault.jpg" alt="GTA 6 на ПК раньше Rockstar: четыре шага из пяти я прошёл" width="100%"></a>
+<a href="https://www.youtube.com/watch?v=pR-3KYYovHM"><img src="https://i.ytimg.com/vi/pR-3KYYovHM/mqdefault.jpg" alt="GTA 6 на ПК раньше Rockstar: четыре шага из пяти я прошёл" width="100%"></a>
 <br><b><a href="https://www.youtube.com/watch?v=pR-3KYYovHM">GTA 6 на ПК раньше Rockstar: четыре шага из пяти я прошёл</a></b>
 <br><sub>21 ноября 2026</sub>
 </td>
